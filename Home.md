@@ -5,7 +5,7 @@ This is my first project in 4PROGRESS_LAB! lol
 Performance Comparison between Laser-based SLAM and ORB-SLAM on Fetch Robot and
 Robust Improvement
 
-#** Purpose:**
+# **Purpose:**
 Realize simultaneous localization and mapping on Fetch Robot based on its ground
 laser scan and RGB-D camera. Finally, I hope I could give out a robust SLAM
 performance to help SLAM++ project.
