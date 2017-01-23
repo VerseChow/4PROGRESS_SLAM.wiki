@@ -18,3 +18,6 @@ performance to help SLAM++ project.
 * Implement ORB SLAM algorithm on Fetch and visualize it on Laptop
 * Find a way to enhance ORB SLAM performance with combination of 2D SLAM
 * and sensor-fusion
+
+# **Weekly Update**
+Week1 1/22/2017
