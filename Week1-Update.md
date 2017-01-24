@@ -3,4 +3,4 @@ I decide to use RVIZ to visualize and debug my code in the future, and use my pr
 
 ![1](Week Update/Week1 Update/Screenshot from 2017-01-22 23:26:10.png)
 
-program test pic, visualize the laser scan
+program test picture, visualize the laser scan
