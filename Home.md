@@ -20,4 +20,4 @@ performance to help SLAM++ project.
 * and sensor-fusion
 
 # **Weekly Update**
-Week1 1/22/2017
+[Week1 1/22/2017](Week1-Update.md)
