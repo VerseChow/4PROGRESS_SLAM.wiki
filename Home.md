@@ -19,5 +19,3 @@ performance to help SLAM++ project.
 * Find a way to enhance ORB SLAM performance with combination of 2D SLAM
 * and sensor-fusion
 
-# **Weekly Update**
-[Week1 1/22/2017](Week1-Update.md)
