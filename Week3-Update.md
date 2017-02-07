@@ -2,8 +2,8 @@ This week, I add translation relationship between map frame and laser scan frame
 
 ![](Week Update/Week3 Update/tf2.png)
 
-Mapping with Odometry Pose
+Fig1. Mapping with Odometry Pose
 
 ![](Week Update/Week3 Update/gmap.png)
 
-Mapping with gmapping
+Fig2. Mapping with gmapping
