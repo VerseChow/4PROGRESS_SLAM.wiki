@@ -7,3 +7,4 @@ Particles sampled by action model. From this we could find the action model work
 
 ![](Week Update/Week4 Update/3.png)
 ![](Week Update/Week4 Update/5.png)
+The pic above show the loop closure performance, we could see there is some drifting of the map so that it contains two walls on the picture, more work has to be done next week for fixing this problem.
