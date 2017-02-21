@@ -7,4 +7,4 @@ The image below is the map I get from the 3rd floor of the EECS building.
 
 ![](Week Update/Week5 Update/1.png)
 
-We could see it perform very well
+We could see it performs very well
